@@ -190,7 +190,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Monster Hunter: World · Updated 2026-12-31 · Shared under the MIT License*
+*Monster Hunter: World · Updated 2027-01-01 · Shared under the MIT License*
 
 
-Updated 2026-12-31.
+Updated 2027-01-01.
